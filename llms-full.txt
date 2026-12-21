@@ -30,7 +30,7 @@ Fig. 01 — Three motor nodes and the hub, as listed below.
 
 ## Everything we make, in one list.
 
-Every node, sensor, hub and station product, with its catalog number and list price.
+Every node, sensor, hub and station product, with its catalog number and list price. The Sync Beacon ships within 2 weeks of your order. The other hardware is in development and open for registration of interest.
 
 | No. | Product | For | Description | Price |
 |---|---|---|---|---|
@@ -70,7 +70,7 @@ Register interest
 
 ### Run better stations
 
-Sync QA on every episode, a motorized leader arm, commissioning and service plans.
+Camera timing checks, a motorized leader arm, commissioning and service plans.
 
 Email us
 
@@ -107,9 +107,11 @@ Each node is calibrated and measured at final test, and the results go in the bo
 
 - Encoder calibration stored on the node, not in a laptop’s config file
 - Backlash, backdrive and torque recorded per serial number
-- The same record goes to makers, OEM customers and our own stations
+- The same record goes to makers and OEM customers
 
 **Unit test card** SmartServo G-2804 · 20:1
+
+Example
 
 Serial | CM-A23-000127
 
@@ -125,7 +127,7 @@ Thermal soak, 30 min | 41 °C | at test
 
 PD contract | 20 V | at test
 
-Each unit’s values are measured at final test. | Final test report
+Example values. Each unit’s own are measured at final test. | Final test report
 
 **05** Assembled
 
@@ -162,6 +164,8 @@ Source: https://checkmatedynamics.com/products.html
 Products | Four families · one bus
 
 Every product is a finished unit that works on its own and joins the same USB-C bus as the rest. Learn one and you know the next: same cable, same status light, same app.
+
+The Sync Beacon ships within 2 weeks of your order. The other hardware is in development and open for registration of interest.
 
 **A** Move
 
@@ -205,7 +209,7 @@ A 14-day timing check is $999 per station; owning a beacon is $1,250. Patent pen
 
 **Station Report** episode 000127
 
-Gold
+Example
 
 Cross-camera skew | 0.21 ms | Gold
 
@@ -213,7 +217,7 @@ Frame drops | 0 / 1,812 | Gold
 
 Drift, session | 0.40 ms/h | Pass
 
-Station Report | C1
+Example values | C1
 
 **D** Power & connect
 
@@ -270,6 +274,8 @@ A closed-loop NEMA 17 that runs on a USB-C charger and sets up in a browser. Add
 **A1.3 · SmartStepper 17 · 25:1** | Cycloidal reducer and output encoder | **$279**
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest%3A%20SmartStepper%2017) | [Volume / OEM](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20SmartStepper%2017)
+
+In development. No units ship yet.
 
 *Output flange · M3 bolt circle, dowels* *25:1 cycloidal · 42 mm square* *NEMA 17 · flying-lead or socketed* *Rear unit · controller, 45.3 mm square* *USB-C · PD, USB, CAN*
 
@@ -428,6 +434,8 @@ A complete brushless actuator: gimbal motor, field-oriented control, magnetic en
 **A2.5 · G-5208 · 25:1** | Cycloidal, output encoder, I/O tile | **$399**
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest%3A%20SmartServo%20G) | [Volume / OEM](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20SmartServo%20G)
+
+In development. No units ship yet.
 
 *G-2804 · iFlight GBM2804H-100T* *G-5208 · iFlight GM5208, 24 winding*
 
@@ -595,7 +603,7 @@ Metric depth from a sensor the size of a thumb, over one USB-C cable and on the 
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest%3A%20Contour) | [OEM enquiry](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Contour)
 
-Sensor figures from ST’s datasheet.
+In development. No units ship yet. Sensor figures from ST’s datasheet.
 
 Resolution | **54 × 42 zones**
 
@@ -710,7 +718,7 @@ Powers, connects and protects a whole arm of nodes. Every port is its own USB-C 
 
 [Talk to us](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Hub%208%20Pro) | [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Hub%208%20Pro)
 
-Ships inside the Checkmate Leader and on its own.
+In development. No units ship yet. It will be sold on its own and inside the Checkmate Leader.
 
 *P1–P8 · node ports, PD + CAN each* *Machined 6061 case*
 
@@ -820,6 +828,7 @@ The smaller hub, for a four-axis arm with a gripper or a bench of nodes. One USB
 
 | Price | $89 |
 |---|---|
+| Availability | In development; no units ship yet |
 | Ports | 5 node ports, USB-C |
 | Power in | One USB-C PD input. 60 W on a plain charger; 100 W with a 100 W charger and a 5 A cable. Works with any USB-C PD charger; none in the box |
 | Bus | CAN to every node port |
@@ -933,6 +942,8 @@ On a 120 fps global-shutter camera it decoded 7,241 of 7,241 frames, and frame t
 
 **Station Report** session 03 · station B-04
 
+Example
+
 Camera A, frames on beacon clock | 1,799 / 1,800
 
 Camera A, dropped · repeated | 1 · 0
@@ -945,7 +956,7 @@ Wrist camera, offset to camera A | −11.8 ms
 
 Shutter type · line time | rolling · 18 µs
 
-Station Report
+Example values, not a customer’s rig
 
 **04** How it works
 
@@ -1103,6 +1114,8 @@ A leader arm that carries its own weight, lets the operator feel the follower’
 
 [Register interest as a design partner](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Checkmate%20Leader)
 
+In development. No Leader ships yet.
+
 **One arm** | Nodes, Hub 8 Pro, structure, handle | **$2,990**
 
 **Pair** | Two arms | **$5,980**
@@ -1111,7 +1124,7 @@ A leader arm that carries its own weight, lets the operator feel the follower’
 
 *D1 · Hub 8 Pro* *A2.5 · G-5208 · 25:1* *A2.3 · G-2804 · 20:1*
 
-Fig. 01 — The parts that make a Leader: eight SmartServo G nodes on one Hub 8 Pro, as sold.
+Fig. 01 — The parts that make a Leader: eight SmartServo G nodes on one Hub 8 Pro. The arm itself is in development.
 
 **01** Operator
 
@@ -1204,7 +1217,7 @@ Source: https://checkmatedynamics.com/stations.html
 
 Ways in / 02 | Robot data floors
 
-Sync QA, a motorized leader arm, commissioning and service for teleoperation stations, built from the nodes we sell on their own.
+Camera timing checks, a motorized leader arm, commissioning and service for teleoperation stations, built from the nodes we sell on their own.
 
 [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Skew Audit](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Skew%20Audit)
 
@@ -1236,9 +1249,11 @@ Engineering time to build a teleop station in-house, before upkeep.
 
 ## What we bring to a station.
 
+The Sync Beacon ships within 2 weeks of your order. The Leader is in development and open to design partners.
+
 |  |  |  |  |  |
 |---|---|---|---|---|
-| C1 | Sync Kit | Sync QA | Beacon and Contour Wrist; a signed Station Report in every episode. Patent pending | From $1,490 / station |
+| C1 | Sync Beacon | Timing check | A clock your cameras film, and a Station Report of how far apart they are. Patent pending | $1,250 |
 | E1 | Checkmate Leader | Teleoperation | Motorized leader arm made of SmartServo G nodes | $2,990 / arm |
 | E2 | Station commissioning | New rigs | Every stream measured and signed off before your data counts | On call |
 | E3 | Skew Audit | Trial | One station, a loaner beacon, a readout of what skew costs you | Free |
@@ -1248,7 +1263,7 @@ Engineering time to build a teleop station in-house, before upkeep.
 
 ## New rigs, measured and signed off before the data counts.
 
-Standing up a new floor or lab? We commission each station remotely: every stream measured, every camera checked, and a signed baseline that says the rig is in sync. A beacon stays on the station.
+Standing up a new floor or lab? We commission each station remotely: every stream measured, every camera checked, and a baseline Station Report that shows where the rig stands. A beacon stays on the station.
 
 [Plan commissioning](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Commissioning)
 
@@ -1264,7 +1279,7 @@ Record 20 episodes on one station with a loaner beacon. We read out every stream
 
 ## A spare part is one node on a shelf.
 
-The Leader is SmartServo G nodes on a Hub 8 Pro. The Sync Kit is a Sync Beacon and Contour Wrist on the same bus. The same units go to makers and robotics companies, built and tested in volume.
+The Leader is SmartServo G nodes on a Hub 8 Pro. The same units are offered to makers and robotics companies, with the same test card.
 
 - Repair is a node swap measured in minutes
 - Calibration and history stay with each node
@@ -1281,15 +1296,15 @@ Monthly plans for installed stations.
 
 Per station · $149 / mo
 
-### Sync Certified
+### Remote timing check
 
-For every Sync Kit station
+$750 setup, 6-month minimum
 
-- Signed Station Report in every dataset
-- Monthly drift report
-- Recalibration
-- Advance replacement of beacon and Contour
-- Software updates
+- A Sync Beacon on loan at your station
+- Setup call
+- Monthly timing check, decoded with you
+- Checks on demand after a camera swap or a rebuild
+- Replacement if the beacon fails
 
 Per pair · $249 / mo
 
@@ -1309,9 +1324,9 @@ Per station · $399 / mo
 For 24/7 floors with 10+ stations
 
 - Spare-node pool sized to your fleet
-- Covers Sync and Leader
+- Covers timing checks and Leader
 
-Terms are confirmed with you before a plan starts.
+Terms are confirmed with you before a plan starts. Leader Care and Floor Uptime open when the Leader ships.
 
 **06** Questions
 
@@ -1329,7 +1344,7 @@ No. Recordings stay on your machines and everything works on-prem. We see only t
 
 **Do the devices touch our network?**
 
-No. The beacon and Contour are USB devices with no radio and no network connection. The recorder plugin runs on your PC.
+No. The beacon and Contour are USB devices with no radio and no network connection. The decoder runs on your PC.
 
 **Will the beacon affect our training data?**
 
@@ -1337,7 +1352,7 @@ It should not: the beacon is a separate USB device and changes nothing on your c
 
 **We already sync our cameras in hardware.**
 
-Keep it. Hardware sync ties those cameras together; the beacon checks every stream on the station, including webcams, joint logs and wrist depth, and certifies each episode.
+Keep it. Hardware sync ties those cameras together; the beacon is an independent check on every camera that can see it, webcams included.
 
 **Can we try it first?**
 
@@ -1398,6 +1413,8 @@ Each unit’s measured numbers, printed and stored on the node.
 **02** Prices
 
 ## Every node, in one list.
+
+All of them are in development. Register interest in the ones you want.
 
 | No. | Node | Best for | What it is | Price |
 |---|---|---|---|---|
@@ -1477,7 +1494,7 @@ Source: https://checkmatedynamics.com/components.html
 
 Ways in / 03 | Robotics companies
 
-For teams building their own arms, grippers, handhelds and rigs: the motion, sensing and sync nodes we use in our own stations, supplied with the records and support a production line needs.
+For teams building their own arms, grippers, handhelds and rigs: the motion, sensing and sync nodes our own station products are designed around, with a test record for every unit and direct support from engineering.
 
 [Talk to engineering](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Engineering)
 
@@ -1524,7 +1541,7 @@ Volume supply terms are agreed with engineering before any order.
 | A1 | SmartStepper 17 | Move | Closed-loop NEMA 17; board-only for your housing | Talk to us |
 | A2 | SmartServo G | Move | Brushless servo, direct or cycloidal; board-only available | Talk to us |
 | B1 | Contour OEM | Sense | Time-of-flight depth module for your own housing | Talk to us |
-| C1 | Sync Beacon | Sync | Independent timing and per-episode certificates for your capture rig. Patent pending | Talk to us |
+| C1 | Sync Beacon | Sync | Timing test instrument for your capture rig. Patent pending | Talk to us |
 | D1 | Hub 8 Pro | Connect | Per-port power and CAN, e-stop, one USB link | Talk to us |
 
 **03** Process
@@ -1691,7 +1708,7 @@ Data floors
 
 ### Email us
 
-Sync Kit, Leader, commissioning, service.
+Sync Beacon, Leader, commissioning, service.
 
 Email us
 
@@ -1782,7 +1799,7 @@ Most open rigs pair a follower arm with a small leader that has the same joint l
 | Availability | Parts you buy and print | Open-source design; parts you buy and print | Prototype, by quote; price on request (franka.de/gello, read 2026-11-10) | In design; $2,990 per arm, register interest |
 | Fit | SO-101 and LeRobot builders | Many follower arms; Franka FR3 variant exists | Franka FR3 labs | Kinematics matched to your follower |
 
-Competitor prices were checked on the vendors’ own pages on 2026-11-10 (see research/aeo/guide-price-check-2026-11-10.md); the Franka parts list is from research/competitor-franka-gello.md, read 2026-10-09. Prices and availability change; check the vendor. Checkmate prices are the list prices on our [Leader](https://checkmatedynamics.com/leader.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor prices were checked on the vendors’ own pages on 2026-11-10; the Franka parts list was read on 2026-10-09. Prices and availability change; check the vendor. Checkmate prices are the list prices on our [Leader](https://checkmatedynamics.com/leader.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Fit
 
@@ -1857,7 +1874,7 @@ LeRobot computes each recorded frame’s timestamp as frame_index / fps, from th
 | OptiTrack eSync 2 | Syncs OptiTrack systems with other devices | $2,199 (OptiTrack, read 2026-11-10) | Built for OptiTrack’s own system |
 | Checkmate Sync Beacon | LED clock your cameras film, stepping every 1 ms; decoder reports drops, repeats, true frame interval and camera-to-camera offset | $1,250 to own; $999 for a 14-day rental | Measures; does not trigger. Cameras must see the face. Patent pending. |
 
-Competitor prices are list prices or retailer listings read on the dates shown; check the vendor before you rely on them (source note: research/aeo/guide-price-check-2026-11-10.md). Beacon prices are on the [Sync Beacon](https://checkmatedynamics.com/sync-beacon.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor prices are list prices or retailer listings read on the dates shown; check the vendor before you rely on them. Beacon prices are on the [Sync Beacon](https://checkmatedynamics.com/sync-beacon.html) page. The beacon is sold as test equipment; our other products are shown before FCC authorization. See [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Check
 
@@ -2170,7 +2187,7 @@ Where we fit: SmartServo G for backdrivable, quiet joints on a leader, wrist, gr
 | Checkmate SmartServo G-2804 · 20:1 | $249 | measured per unit; curves published after the first batch | measured per unit | 14-bit, motor and output | USB-C PD 5 to 20 V with CAN-FD on one cable |
 | Checkmate SmartServo G-5208 · 25:1 | $399 | measured per unit; curves published after the first batch | measured per unit | 14-bit, motor and output | USB-C PD 5 to 20 V with CAN-FD on one cable |
 
-Competitor figures come from the manufacturers’ product pages and resellers, read 2026-11-10 (Seeed, ROBOTIS US, CubeMars, OpenELAB for MyActuator; see research/aeo/guide-price-check-2026-11-10.md). “Est.” marks our own estimate of continuous torque. Prices and stock change; check the vendor. Our prices are the list prices on the [SmartServo G](https://checkmatedynamics.com/smartservo-g.html) page; torque is not yet published for our nodes. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor figures come from the manufacturers’ product pages and resellers, read 2026-11-10 (Seeed, ROBOTIS US, CubeMars, OpenELAB for MyActuator). “Est.” marks our own estimate of continuous torque. Prices and stock change; check the vendor. Our prices are the list prices on the [SmartServo G](https://checkmatedynamics.com/smartservo-g.html) page; torque is not yet published for our nodes. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Stepper
 
@@ -2239,7 +2256,7 @@ Planetary gearboxes made for NEMA 17 motors are sold by StepperOnline and others
 | StepperOnline HHT-14-50 | Harmonic, 50:1; not a NEMA 17 bolt-on | $245.46 (pre-order) | up to 20 arcsec | 5.4 / 18 N·m |
 | Checkmate SmartStepper 17 · 25:1 | Metal cycloidal, 25:1, with motor, driver and output encoder | $279 (the $169 direct node plus the reducer) | measured per unit | measured per unit |
 
-StepperOnline figures come from its product pages, read 2026-11-10 (see research/aeo/guide-price-check-2026-11-10.md); prices change. The planetary and harmonic parts are reducers or motor-and-reducer sets, while ours is a complete node, so the price rows are not like for like. Our prices are the list prices on the [SmartStepper 17](https://checkmatedynamics.com/smartstepper-17.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+StepperOnline figures come from its product pages, read 2026-11-10; prices change. The planetary and harmonic parts are reducers or motor-and-reducer sets, while ours is a complete node, so the price rows are not like for like. Our prices are the list prices on the [SmartStepper 17](https://checkmatedynamics.com/smartstepper-17.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Choosing
 
@@ -2309,7 +2326,7 @@ Questions about this page: [contact@checkmatedynamics.com](mailto:contact@checkm
 
 Source: https://checkmatedynamics.com/legal.html
 
-Legal | Updated October 31, 2026
+Legal | Updated December 21, 2026
 
 The FCC notice, the pre-order terms, your rights if we are late, and how we publish specifications. One page, so the product pages can stay about the product.
 
@@ -2319,7 +2336,11 @@ The FCC notice, the pre-order terms, your rights if we are late, and how we publ
 
 This device has not been authorized as required by the rules of the Federal Communications Commission. This device is not, and may not be, offered for sale or lease, or sold or leased, until authorization is obtained.
 
-This is the notice required by 47 CFR 2.803 for a device that is shown before it has the FCC authorization it needs. It applies to every Checkmate Dynamics electronic product on this site until that product is authorized. Products are US only at launch.
+This is the notice required by 47 CFR 2.803 for a device that is shown before it has the FCC authorization it needs. It applies to every Checkmate Dynamics electronic product on this site, other than the Sync Beacon, until that product is authorized. Products are US only at launch.
+
+## Sync Beacon
+
+The Sync Beacon is offered under 47 CFR 15.103(c), which covers digital devices used exclusively as industrial, commercial or medical test equipment. We sell and rent it to labs and companies only, for use only as test equipment. The notice above and the conditions below do not apply to it.
 
 ## Conditional sale
 

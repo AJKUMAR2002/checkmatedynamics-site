@@ -30,7 +30,7 @@ Planetary gearboxes made for NEMA 17 motors are sold by StepperOnline and others
 | StepperOnline HHT-14-50 | Harmonic, 50:1; not a NEMA 17 bolt-on | $245.46 (pre-order) | up to 20 arcsec | 5.4 / 18 N·m |
 | Checkmate SmartStepper 17 · 25:1 | Metal cycloidal, 25:1, with motor, driver and output encoder | $279 (the $169 direct node plus the reducer) | measured per unit | measured per unit |
 
-StepperOnline figures come from its product pages, read 2026-11-10 (see research/aeo/guide-price-check-2026-11-10.md); prices change. The planetary and harmonic parts are reducers or motor-and-reducer sets, while ours is a complete node, so the price rows are not like for like. Our prices are the list prices on the [SmartStepper 17](https://checkmatedynamics.com/smartstepper-17.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+StepperOnline figures come from its product pages, read 2026-11-10; prices change. The planetary and harmonic parts are reducers or motor-and-reducer sets, while ours is a complete node, so the price rows are not like for like. Our prices are the list prices on the [SmartStepper 17](https://checkmatedynamics.com/smartstepper-17.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Choosing
 

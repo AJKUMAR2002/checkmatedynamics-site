@@ -4,7 +4,7 @@ Source: https://checkmatedynamics.com/components.html
 
 Ways in / 03 | Robotics companies
 
-For teams building their own arms, grippers, handhelds and rigs: the motion, sensing and sync nodes we use in our own stations, supplied with the records and support a production line needs.
+For teams building their own arms, grippers, handhelds and rigs: the motion, sensing and sync nodes our own station products are designed around, with a test record for every unit and direct support from engineering.
 
 [Talk to engineering](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Engineering)
 
@@ -51,7 +51,7 @@ Volume supply terms are agreed with engineering before any order.
 | A1 | SmartStepper 17 | Move | Closed-loop NEMA 17; board-only for your housing | Talk to us |
 | A2 | SmartServo G | Move | Brushless servo, direct or cycloidal; board-only available | Talk to us |
 | B1 | Contour OEM | Sense | Time-of-flight depth module for your own housing | Talk to us |
-| C1 | Sync Beacon | Sync | Independent timing and per-episode certificates for your capture rig. Patent pending | Talk to us |
+| C1 | Sync Beacon | Sync | Timing test instrument for your capture rig. Patent pending | Talk to us |
 | D1 | Hub 8 Pro | Connect | Per-port power and CAN, e-stop, one USB link | Talk to us |
 
 **03** Process

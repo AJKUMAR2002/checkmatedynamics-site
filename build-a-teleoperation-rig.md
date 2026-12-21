@@ -31,7 +31,7 @@ Most open rigs pair a follower arm with a small leader that has the same joint l
 | Availability | Parts you buy and print | Open-source design; parts you buy and print | Prototype, by quote; price on request (franka.de/gello, read 2026-11-10) | In design; $2,990 per arm, register interest |
 | Fit | SO-101 and LeRobot builders | Many follower arms; Franka FR3 variant exists | Franka FR3 labs | Kinematics matched to your follower |
 
-Competitor prices were checked on the vendors’ own pages on 2026-11-10 (see research/aeo/guide-price-check-2026-11-10.md); the Franka parts list is from research/competitor-franka-gello.md, read 2026-10-09. Prices and availability change; check the vendor. Checkmate prices are the list prices on our [Leader](https://checkmatedynamics.com/leader.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor prices were checked on the vendors’ own pages on 2026-11-10; the Franka parts list was read on 2026-10-09. Prices and availability change; check the vendor. Checkmate prices are the list prices on our [Leader](https://checkmatedynamics.com/leader.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Fit
 

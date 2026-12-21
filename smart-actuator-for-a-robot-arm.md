@@ -31,7 +31,7 @@ Where we fit: SmartServo G for backdrivable, quiet joints on a leader, wrist, gr
 | Checkmate SmartServo G-2804 · 20:1 | $249 | measured per unit; curves published after the first batch | measured per unit | 14-bit, motor and output | USB-C PD 5 to 20 V with CAN-FD on one cable |
 | Checkmate SmartServo G-5208 · 25:1 | $399 | measured per unit; curves published after the first batch | measured per unit | 14-bit, motor and output | USB-C PD 5 to 20 V with CAN-FD on one cable |
 
-Competitor figures come from the manufacturers’ product pages and resellers, read 2026-11-10 (Seeed, ROBOTIS US, CubeMars, OpenELAB for MyActuator; see research/aeo/guide-price-check-2026-11-10.md). “Est.” marks our own estimate of continuous torque. Prices and stock change; check the vendor. Our prices are the list prices on the [SmartServo G](https://checkmatedynamics.com/smartservo-g.html) page; torque is not yet published for our nodes. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor figures come from the manufacturers’ product pages and resellers, read 2026-11-10 (Seeed, ROBOTIS US, CubeMars, OpenELAB for MyActuator). “Est.” marks our own estimate of continuous torque. Prices and stock change; check the vendor. Our prices are the list prices on the [SmartServo G](https://checkmatedynamics.com/smartservo-g.html) page; torque is not yet published for our nodes. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Stepper
 

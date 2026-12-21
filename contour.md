@@ -14,7 +14,7 @@ Metric depth from a sensor the size of a thumb, over one USB-C cable and on the 
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest%3A%20Contour) | [OEM enquiry](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Contour)
 
-Sensor figures from ST’s datasheet.
+In development. No units ship yet. Sensor figures from ST’s datasheet.
 
 Resolution | **54 × 42 zones**
 

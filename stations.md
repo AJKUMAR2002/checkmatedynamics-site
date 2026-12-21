@@ -4,7 +4,7 @@ Source: https://checkmatedynamics.com/stations.html
 
 Ways in / 02 | Robot data floors
 
-Sync QA, a motorized leader arm, commissioning and service for teleoperation stations, built from the nodes we sell on their own.
+Camera timing checks, a motorized leader arm, commissioning and service for teleoperation stations, built from the nodes we sell on their own.
 
 [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Skew Audit](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Skew%20Audit)
 
@@ -36,9 +36,11 @@ Engineering time to build a teleop station in-house, before upkeep.
 
 ## What we bring to a station.
 
+The Sync Beacon ships within 2 weeks of your order. The Leader is in development and open to design partners.
+
 |  |  |  |  |  |
 |---|---|---|---|---|
-| C1 | Sync Kit | Sync QA | Beacon and Contour Wrist; a signed Station Report in every episode. Patent pending | From $1,490 / station |
+| C1 | Sync Beacon | Timing check | A clock your cameras film, and a Station Report of how far apart they are. Patent pending | $1,250 |
 | E1 | Checkmate Leader | Teleoperation | Motorized leader arm made of SmartServo G nodes | $2,990 / arm |
 | E2 | Station commissioning | New rigs | Every stream measured and signed off before your data counts | On call |
 | E3 | Skew Audit | Trial | One station, a loaner beacon, a readout of what skew costs you | Free |
@@ -48,7 +50,7 @@ Engineering time to build a teleop station in-house, before upkeep.
 
 ## New rigs, measured and signed off before the data counts.
 
-Standing up a new floor or lab? We commission each station remotely: every stream measured, every camera checked, and a signed baseline that says the rig is in sync. A beacon stays on the station.
+Standing up a new floor or lab? We commission each station remotely: every stream measured, every camera checked, and a baseline Station Report that shows where the rig stands. A beacon stays on the station.
 
 [Plan commissioning](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Commissioning)
 
@@ -64,7 +66,7 @@ Record 20 episodes on one station with a loaner beacon. We read out every stream
 
 ## A spare part is one node on a shelf.
 
-The Leader is SmartServo G nodes on a Hub 8 Pro. The Sync Kit is a Sync Beacon and Contour Wrist on the same bus. The same units go to makers and robotics companies, built and tested in volume.
+The Leader is SmartServo G nodes on a Hub 8 Pro. The same units are offered to makers and robotics companies, with the same test card.
 
 - Repair is a node swap measured in minutes
 - Calibration and history stay with each node
@@ -81,15 +83,15 @@ Monthly plans for installed stations.
 
 Per station · $149 / mo
 
-### Sync Certified
+### Remote timing check
 
-For every Sync Kit station
+$750 setup, 6-month minimum
 
-- Signed Station Report in every dataset
-- Monthly drift report
-- Recalibration
-- Advance replacement of beacon and Contour
-- Software updates
+- A Sync Beacon on loan at your station
+- Setup call
+- Monthly timing check, decoded with you
+- Checks on demand after a camera swap or a rebuild
+- Replacement if the beacon fails
 
 Per pair · $249 / mo
 
@@ -109,9 +111,9 @@ Per station · $399 / mo
 For 24/7 floors with 10+ stations
 
 - Spare-node pool sized to your fleet
-- Covers Sync and Leader
+- Covers timing checks and Leader
 
-Terms are confirmed with you before a plan starts.
+Terms are confirmed with you before a plan starts. Leader Care and Floor Uptime open when the Leader ships.
 
 **06** Questions
 
@@ -129,7 +131,7 @@ No. Recordings stay on your machines and everything works on-prem. We see only t
 
 **Do the devices touch our network?**
 
-No. The beacon and Contour are USB devices with no radio and no network connection. The recorder plugin runs on your PC.
+No. The beacon and Contour are USB devices with no radio and no network connection. The decoder runs on your PC.
 
 **Will the beacon affect our training data?**
 
@@ -137,7 +139,7 @@ It should not: the beacon is a separate USB device and changes nothing on your c
 
 **We already sync our cameras in hardware.**
 
-Keep it. Hardware sync ties those cameras together; the beacon checks every stream on the station, including webcams, joint logs and wrist depth, and certifies each episode.
+Keep it. Hardware sync ties those cameras together; the beacon is an independent check on every camera that can see it, webcams included.
 
 **Can we try it first?**
 

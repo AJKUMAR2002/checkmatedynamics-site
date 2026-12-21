@@ -98,6 +98,8 @@ On a 120 fps global-shutter camera it decoded 7,241 of 7,241 frames, and frame t
 
 **Station Report** session 03 · station B-04
 
+Example
+
 Camera A, frames on beacon clock | 1,799 / 1,800
 
 Camera A, dropped · repeated | 1 · 0
@@ -110,7 +112,7 @@ Wrist camera, offset to camera A | −11.8 ms
 
 Shutter type · line time | rolling · 18 µs
 
-Station Report
+Example values, not a customer’s rig
 
 **04** How it works
 

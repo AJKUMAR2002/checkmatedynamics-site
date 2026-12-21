@@ -18,6 +18,8 @@ A complete brushless actuator: gimbal motor, field-oriented control, magnetic en
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest%3A%20SmartServo%20G) | [Volume / OEM](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20SmartServo%20G)
 
+In development. No units ship yet.
+
 *G-2804 · iFlight GBM2804H-100T* *G-5208 · iFlight GM5208, 24 winding*
 
 **Fig. 01** SmartServo G nodes, both motor sizes

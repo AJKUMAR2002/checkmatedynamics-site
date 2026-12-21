@@ -2,7 +2,7 @@
   "name": "Checkmate Dynamics",
   "url": "https://checkmatedynamics.com/",
   "currency": "USD",
-  "note": "Prices are list prices in USD. Questions about any product: contact@checkmatedynamics.com. Specifications are datasheet figures, values set by our design, or bench measurements; see https://checkmatedynamics.com/legal.md. Status is one of: in design, prototype, service.",
+  "note": "Prices are list prices in USD. Questions about any product: contact@checkmatedynamics.com. Specifications are datasheet figures, values set by our design, or bench measurements; see https://checkmatedynamics.com/legal.md. Status is one of: available, in design, prototype, service.",
   "families": [
     {
       "id": "A1",
@@ -362,7 +362,7 @@
       "group": "Sync",
       "for": "Stations · OEM",
       "description": "Timing test instrument: every camera on one clock. Patent pending",
-      "status": "in design",
+      "status": "available",
       "price": {
         "amount": 1250,
         "currency": "USD",

@@ -617,6 +617,8 @@ body.nav-open { overflow: hidden; }
 /* inline text links are 44 px tall touch targets on phones, without moving the text */
 @media (max-width: 900px) {
   .link, .fine a, .stat .fine a, .copy a:not(.btn), p a:not(.btn) { display: inline-block; padding: 12px 0; margin: -12px 0; position: static; }
+  /* the underline follows the text, not the padded touch target, so wrapped rows never strike through the line below */
+  .link, .stat .fine a { border-bottom: 0; text-decoration: underline 1px var(--line-2); text-underline-offset: 5px; }
   .link::before, .fine a::before, .ph-meta a::before { display: none; }
   .ph-meta a { display: inline-block; padding: 16px 0; margin: -16px 0; min-width: 44px; }
   .compose .eq a, .compose .eq > span.pt { min-height: 44px; }

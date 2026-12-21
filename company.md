@@ -80,7 +80,7 @@ Data floors
 
 ### Email us
 
-Sync Kit, Leader, commissioning, service.
+Sync Beacon, Leader, commissioning, service.
 
 Email us
 

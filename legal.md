@@ -2,7 +2,7 @@
 
 Source: https://checkmatedynamics.com/legal.html
 
-Legal | Updated October 31, 2026
+Legal | Updated December 21, 2026
 
 The FCC notice, the pre-order terms, your rights if we are late, and how we publish specifications. One page, so the product pages can stay about the product.
 
@@ -12,7 +12,11 @@ The FCC notice, the pre-order terms, your rights if we are late, and how we publ
 
 This device has not been authorized as required by the rules of the Federal Communications Commission. This device is not, and may not be, offered for sale or lease, or sold or leased, until authorization is obtained.
 
-This is the notice required by 47 CFR 2.803 for a device that is shown before it has the FCC authorization it needs. It applies to every Checkmate Dynamics electronic product on this site until that product is authorized. Products are US only at launch.
+This is the notice required by 47 CFR 2.803 for a device that is shown before it has the FCC authorization it needs. It applies to every Checkmate Dynamics electronic product on this site, other than the Sync Beacon, until that product is authorized. Products are US only at launch.
+
+## Sync Beacon
+
+The Sync Beacon is offered under 47 CFR 15.103(c), which covers digital devices used exclusively as industrial, commercial or medical test equipment. We sell and rent it to labs and companies only, for use only as test equipment. The notice above and the conditions below do not apply to it.
 
 ## Conditional sale
 

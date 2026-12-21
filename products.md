@@ -6,6 +6,8 @@ Products | Four families · one bus
 
 Every product is a finished unit that works on its own and joins the same USB-C bus as the rest. Learn one and you know the next: same cable, same status light, same app.
 
+The Sync Beacon ships within 2 weeks of your order. The other hardware is in development and open for registration of interest.
+
 **A** Move
 
 ## Motor nodes with everything inside.
@@ -48,7 +50,7 @@ A 14-day timing check is $999 per station; owning a beacon is $1,250. Patent pen
 
 **Station Report** episode 000127
 
-Gold
+Example
 
 Cross-camera skew | 0.21 ms | Gold
 
@@ -56,7 +58,7 @@ Frame drops | 0 / 1,812 | Gold
 
 Drift, session | 0.40 ms/h | Pass
 
-Station Report | C1
+Example values | C1
 
 **D** Power & connect
 

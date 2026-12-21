@@ -33,7 +33,7 @@ LeRobot computes each recorded frame’s timestamp as frame_index / fps, from th
 | OptiTrack eSync 2 | Syncs OptiTrack systems with other devices | $2,199 (OptiTrack, read 2026-11-10) | Built for OptiTrack’s own system |
 | Checkmate Sync Beacon | LED clock your cameras film, stepping every 1 ms; decoder reports drops, repeats, true frame interval and camera-to-camera offset | $1,250 to own; $999 for a 14-day rental | Measures; does not trigger. Cameras must see the face. Patent pending. |
 
-Competitor prices are list prices or retailer listings read on the dates shown; check the vendor before you rely on them (source note: research/aeo/guide-price-check-2026-11-10.md). Beacon prices are on the [Sync Beacon](https://checkmatedynamics.com/sync-beacon.html) page. Checkmate products are shown before FCC authorization; see [Legal](https://checkmatedynamics.com/legal.html#fcc).
+Competitor prices are list prices or retailer listings read on the dates shown; check the vendor before you rely on them. Beacon prices are on the [Sync Beacon](https://checkmatedynamics.com/sync-beacon.html) page. The beacon is sold as test equipment; our other products are shown before FCC authorization. See [Legal](https://checkmatedynamics.com/legal.html#fcc).
 
 **03** Check
 

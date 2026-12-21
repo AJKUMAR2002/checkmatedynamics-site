@@ -10,7 +10,7 @@ Powers, connects and protects a whole arm of nodes. Every port is its own USB-C 
 
 [Talk to us](mailto:contact@checkmatedynamics.com?subject=Parts%20and%20OEM%20enquiry%3A%20Hub%208%20Pro) | [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Hub%208%20Pro)
 
-Ships inside the Checkmate Leader and on its own.
+In development. No units ship yet. It will be sold on its own and inside the Checkmate Leader.
 
 *P1–P8 · node ports, PD + CAN each* *Machined 6061 case*
 
@@ -120,6 +120,7 @@ The smaller hub, for a four-axis arm with a gripper or a bench of nodes. One USB
 
 | Price | $89 |
 |---|---|
+| Availability | In development; no units ship yet |
 | Ports | 5 node ports, USB-C |
 | Power in | One USB-C PD input. 60 W on a plain charger; 100 W with a 100 W charger and a 5 A cable. Works with any USB-C PD charger; none in the box |
 | Bus | CAN to every node port |

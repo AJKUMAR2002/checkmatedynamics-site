@@ -46,6 +46,8 @@ Each unit’s measured numbers, printed and stored on the node.
 
 ## Every node, in one list.
 
+All of them are in development. Register interest in the ones you want.
+
 | No. | Node | Best for | What it is | Price |
 |---|---|---|---|---|
 | A1.1 | SmartStepper 17 Board | Printers, CNC | Closed-loop controller for your own NEMA 17 | $79 |

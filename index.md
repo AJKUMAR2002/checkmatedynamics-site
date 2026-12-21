@@ -22,7 +22,7 @@ Fig. 01 — Three motor nodes and the hub, as listed below.
 
 ## Everything we make, in one list.
 
-Every node, sensor, hub and station product, with its catalog number and list price.
+Every node, sensor, hub and station product, with its catalog number and list price. The Sync Beacon ships within 2 weeks of your order. The other hardware is in development and open for registration of interest.
 
 | No. | Product | For | Description | Price |
 |---|---|---|---|---|
@@ -62,7 +62,7 @@ Register interest
 
 ### Run better stations
 
-Sync QA on every episode, a motorized leader arm, commissioning and service plans.
+Camera timing checks, a motorized leader arm, commissioning and service plans.
 
 Email us
 
@@ -99,9 +99,11 @@ Each node is calibrated and measured at final test, and the results go in the bo
 
 - Encoder calibration stored on the node, not in a laptop’s config file
 - Backlash, backdrive and torque recorded per serial number
-- The same record goes to makers, OEM customers and our own stations
+- The same record goes to makers and OEM customers
 
 **Unit test card** SmartServo G-2804 · 20:1
+
+Example
 
 Serial | CM-A23-000127
 
@@ -117,7 +119,7 @@ Thermal soak, 30 min | 41 °C | at test
 
 PD contract | 20 V | at test
 
-Each unit’s values are measured at final test. | Final test report
+Example values. Each unit’s own are measured at final test. | Final test report
 
 **05** Assembled
 
