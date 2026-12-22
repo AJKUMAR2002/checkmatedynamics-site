@@ -6,7 +6,7 @@ Ways in / 02 | Robot data floors
 
 Camera timing checks, a motorized leader arm, commissioning and service for teleoperation stations, built from the nodes we sell on their own.
 
-[Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Skew Audit](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Skew%20Audit)
+[Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Rent a beacon](https://checkmatedynamics.com/sync-beacon.html#offers)
 
 **01** Context
 
@@ -43,7 +43,7 @@ The Sync Beacon ships within 2 weeks of your order. The Leader is in development
 | C1 | Sync Beacon | Timing check | A clock your cameras film, and a Station Report of how far apart they are. Patent pending | $1,250 |
 | E1 | Checkmate Leader | Teleoperation | Motorized leader arm made of SmartServo G nodes | $2,990 / arm |
 | E2 | Station commissioning | New rigs | Every stream measured and signed off before your data counts | On call |
-| E3 | Skew Audit | Trial | One station, a loaner beacon, a readout of what skew costs you | Free |
+| E3 | 14-day beacon rental | Trial | A Sync Beacon at one station, with a setup call and a Station Report | $999 / station |
 | E4 | Service plans | Uptime | Spares, advance replacement, recalibration, reports | From $149 / mo |
 
 **03** Commissioning
@@ -54,13 +54,13 @@ Standing up a new floor or lab? We commission each station remotely: every strea
 
 [Plan commissioning](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Commissioning)
 
-Skew Audit
+14-day rental
 
-### A number about your own stations, in week one.
+### A number about your own station, in two weeks.
 
-Record 20 episodes on one station with a loaner beacon. We read out every stream’s skew and the episodes it’s costing you.
+Rent a Sync Beacon for one station: $999 for 14 days, with a setup call, a Station Report, a closing call to go through it, and shipping both ways.
 
-[Request a Skew Audit](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Skew%20Audit)
+[See the rental](https://checkmatedynamics.com/sync-beacon.html#offers)
 
 **04** Built from nodes
 
@@ -143,10 +143,10 @@ Keep it. Hardware sync ties those cameras together; the beacon is an independent
 
 **Can we try it first?**
 
-Start with a Skew Audit on one station. Register your interest and we agree the details on a call.
+Yes. Rent a Sync Beacon for one station: $999 for 14 days. Keep that beacon within 30 days of the rental starting and $500 of the rental counts toward it.
 
 Related: [Checkmate Leader](https://checkmatedynamics.com/leader.html) · [Sync Beacon](https://checkmatedynamics.com/sync-beacon.html) · [Hub 8 Pro](https://checkmatedynamics.com/hub-8.html) · [SmartServo G](https://checkmatedynamics.com/smartservo-g.html) · [Contour](https://checkmatedynamics.com/contour.html) · [Guides](https://checkmatedynamics.com/guides.html)
 
-## Twenty minutes, one station, a real number.
+## Two weeks, one station, a real number.
 
-[Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Skew Audit](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call%3A%20Skew%20Audit)
+[Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call) | [Rent a beacon](https://checkmatedynamics.com/sync-beacon.html#offers)
