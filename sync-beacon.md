@@ -10,7 +10,7 @@ The cameras in a robot recording rarely share a clock. Host timestamps are late 
 
 **Own one** | A founding Sync Beacon, yours | **$1,250**
 
-[Book a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
+[Request a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
 
 A timing test instrument for rig validation and QA. Sold to labs and companies. Guides: [check sync in a recording](https://checkmatedynamics.com/check-multi-camera-sync-in-a-recording.html), [measure latency per frame](https://checkmatedynamics.com/measure-camera-latency-per-frame.html), [sync cameras and joints](https://checkmatedynamics.com/sync-cameras-and-joints.html).
 
@@ -256,4 +256,4 @@ Related: [Stations](https://checkmatedynamics.com/stations.html) · [Sync camera
 
 Send us your cameras and frame rates. We reply with the quickest way to measure your rig.
 
-[Book a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
+[Request a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers

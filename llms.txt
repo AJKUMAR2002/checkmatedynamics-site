@@ -37,7 +37,7 @@ Specifications are datasheet figures, values set by our design, or bench measure
 
 - [Makers](https://checkmatedynamics.com/makers.md): Motor nodes with the driver, encoder, controller and gearbox built in. Plug in, open the app in a browser, move. Script from Python when ready.
 - [Components](https://checkmatedynamics.com/components.md): For teams building their own arms, grippers, handhelds and rigs: the motion, sensing and sync nodes we use in our stations, with per-unit test records.
-- [Contact](https://checkmatedynamics.com/contact.md): Makers register interest, data floors book a call, robotics companies talk to engineering. Write to the team at contact@checkmatedynamics.com.
+- [Contact](https://checkmatedynamics.com/contact.md): Makers register interest, data floors ask about a station, robotics companies talk to engineering. Write to the team at contact@checkmatedynamics.com.
 
 ## Company
 

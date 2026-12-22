@@ -26,7 +26,7 @@ A product that has not yet received the FCC authorization it needs is sold on th
 - Your order is conditional on that authorization. We do not ship the product before it is obtained.
 - If authorization is not obtained, your order is cancelled and you receive a full refund.
 
-The same three conditions are shown at checkout.
+The same three conditions are shown before you pay.
 
 **02** Pre-orders
 
@@ -37,7 +37,7 @@ A pre-order is an order for a product that is not yet in stock. The product page
 - You can cancel before it ships and we refund you in full, on request.
 - If an order holds a pre-order item and an in-stock item, the whole order ships together when the last item is ready.
 - If the product does not receive the FCC authorization it needs, we cancel the order and refund you in full.
-- Prices are in US dollars. Sales tax and shipping are shown at checkout before you pay.
+- Prices are in US dollars. Sales tax and shipping are shown before you pay.
 
 ## If we are late
 

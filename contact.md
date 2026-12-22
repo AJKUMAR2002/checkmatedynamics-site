@@ -4,7 +4,7 @@ Source: https://checkmatedynamics.com/contact.html
 
 Contact | Interest · Call · Parts
 
-Makers register interest, data floors book a call, robotics companies talk to engineering.
+Makers register interest, data floors ask about a station, robotics companies talk to engineering.
 
 Write to the team [contact@checkmatedynamics.com](mailto:contact@checkmatedynamics.com?subject=Hello)
 

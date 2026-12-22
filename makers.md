@@ -60,7 +60,7 @@ All of them are in development. Register interest in the ones you want.
 | A2.5 | G-5208 · 25:1 | Heavier joints | Cycloidal, output encoder, I/O tile | $399 |
 | D3 | I/O tile | SmartServo G | Qwiic and AUX ports | $19 |
 | B3 | Output encoder | Retrofit | Reads a reducer’s output angle | $29 |
-| B1 | Contour | Depth | Time-of-flight lidar depth sensor | Register interest |
+| B1 | Contour | Depth | Time-of-flight lidar depth sensor | $349 |
 
 **03** Upgrade path
 

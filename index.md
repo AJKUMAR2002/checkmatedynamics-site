@@ -143,6 +143,6 @@ C1 Station timing
 
 ## Tell us what you’re building.
 
-Makers register interest. Data floors book a call. Robotics companies talk to engineering.
+Makers register interest. Data floors ask about a station. Robotics companies talk to engineering.
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest) | [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call)

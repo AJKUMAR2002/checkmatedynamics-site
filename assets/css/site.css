@@ -939,3 +939,12 @@ body.bag-lock { overflow: hidden; }
 
 /* Nov 24: real photos and video (founder's own shots, used as shot), framed like the plates */
 .fig.photo img, .fig.photo video { display: block; width: 100%; height: auto; background: #000; }
+
+/* page heroes on phone and tablet: the side column (lede and buttons) keeps clear of the headline */
+@media (max-width: 900px) { .ph .d1 + .c10-12 { margin-top: 32px; } }
+
+/* section labels in plain grids: same clear space above the content as the section heads */
+@media (max-width: 900px) { .wrap.grid:not(.pair) > .sec-index { margin-bottom: 20px; } }
+
+/* the SmartServo G renders are black on black: lift them so the housing edges read on ordinary screens */
+.plate img[src*="/ssg-"] { filter: brightness(1.55); }

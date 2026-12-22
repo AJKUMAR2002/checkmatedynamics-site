@@ -22,7 +22,7 @@ Price of an hour of finished teleop data, early 2024 to March 2026.
 
 **20–30%**
 
-Episodes rejected on new rigs, with timing skew named as the top reason.
+Episodes rejected in a new rig’s first two weeks, with timing skew named as the top reason.
 
 [Dexset](https://dexset.ai/blogs/teleoperation-data-collection-robot-learning-complete-2026/), 2026, vendor source
 

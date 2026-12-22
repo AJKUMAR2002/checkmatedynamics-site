@@ -151,7 +151,7 @@ C1 Station timing
 
 ## Tell us what you’re building.
 
-Makers register interest. Data floors book a call. Robotics companies talk to engineering.
+Makers register interest. Data floors ask about a station. Robotics companies talk to engineering.
 
 [Register interest](mailto:contact@checkmatedynamics.com?subject=Register%20interest) | [Email us](mailto:contact@checkmatedynamics.com?subject=Data%20station%20call)
 
@@ -854,7 +854,7 @@ The cameras in a robot recording rarely share a clock. Host timestamps are late 
 
 **Own one** | A founding Sync Beacon, yours | **$1,250**
 
-[Book a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
+[Request a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
 
 A timing test instrument for rig validation and QA. Sold to labs and companies. Guides: [check sync in a recording](https://checkmatedynamics.com/check-multi-camera-sync-in-a-recording.html), [measure latency per frame](https://checkmatedynamics.com/measure-camera-latency-per-frame.html), [sync cameras and joints](https://checkmatedynamics.com/sync-cameras-and-joints.html).
 
@@ -1100,7 +1100,7 @@ Related: [Stations](https://checkmatedynamics.com/stations.html) · [Sync camera
 
 Send us your cameras and frame rates. We reply with the quickest way to measure your rig.
 
-[Book a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
+[Request a timing check](mailto:contact@checkmatedynamics.com?subject=Sync%20Beacon%20timing%20check&body=Cameras%20and%20frame%20rates%3A%0ARobot%20and%20recorder%3A%0ALocation%3A) | See the offers
 
 ---
 
@@ -1235,7 +1235,7 @@ Price of an hour of finished teleop data, early 2024 to March 2026.
 
 **20–30%**
 
-Episodes rejected on new rigs, with timing skew named as the top reason.
+Episodes rejected in a new rig’s first two weeks, with timing skew named as the top reason.
 
 [Dexset](https://dexset.ai/blogs/teleoperation-data-collection-robot-learning-complete-2026/), 2026, vendor source
 
@@ -1428,7 +1428,7 @@ All of them are in development. Register interest in the ones you want.
 | A2.5 | G-5208 · 25:1 | Heavier joints | Cycloidal, output encoder, I/O tile | $399 |
 | D3 | I/O tile | SmartServo G | Qwiic and AUX ports | $19 |
 | B3 | Output encoder | Retrofit | Reads a reducer’s output angle | $29 |
-| B1 | Contour | Depth | Time-of-flight lidar depth sensor | Register interest |
+| B1 | Contour | Depth | Time-of-flight lidar depth sensor | $349 |
 
 **03** Upgrade path
 
@@ -1580,7 +1580,7 @@ Source: https://checkmatedynamics.com/contact.html
 
 Contact | Interest · Call · Parts
 
-Makers register interest, data floors book a call, robotics companies talk to engineering.
+Makers register interest, data floors ask about a station, robotics companies talk to engineering.
 
 Write to the team [contact@checkmatedynamics.com](mailto:contact@checkmatedynamics.com?subject=Hello)
 
@@ -2037,7 +2037,7 @@ A host timestamp records when a frame arrived. USB scheduling and bus contention
 |---|---|---|---|
 | Software timestamps only | Arrival time on the host; frame-to-frame spacing | Free | Cannot see latency, because it never sees the sensor. Shows arrival jitter only |
 | Hardware trigger and a trigger log | Latency from a known exposure start, for cameras with a trigger input | From $85 for trigger cables (vendor listing, read 2026-11-10); wiring and a logger | Needs cameras with a trigger input; the trigger starts the exposure, so webcams are out |
-| PTP or a vendor “global time” | Device clocks kept together over a network or by the SDK | Network or SDK setup; device support required | Syncs clocks, but you still cannot see whether a frame’s stamp matches its exposure. Intel notes that matching frame rates does not prove sync ([librealsense #11669](https://github.com/IntelRealSense/librealsense/issues/11669), read Nov 24, 2026) |
+| PTP or a vendor “global time” | Device clocks kept together over a network or by the SDK | Network or SDK setup; device support required | Syncs clocks, but you still cannot see whether a frame’s stamp matches its exposure. Intel notes that matching frame rates does not prove sync ([librealsense #11669](https://github.com/realsenseai/librealsense/issues/11669), read Nov 24, 2026) |
 | Film a clock, read it in each frame | True exposure time of every frame, so latency, jitter, real frame rate, drops and repeats | An LED clock and a decoder; one minute of recording per camera | The clock must be in view; rolling-shutter cameras need the row position taken into account |
 
 LED-based latency rigs are published: one drives an LED from the host and compares the first bright frame with the pulse time ([White Rose paper](https://eprints.whiterose.ac.uk/179726/1/A-LED-Based-IRRGB-End-to-End-Latency-Measurement-Device-Paper.pdf), read Nov 24, 2026), and NVIDIA’s Holoscan tool uses a photodetector against PTP-stamped events ([NVIDIA docs](https://docs.nvidia.com/holoscan/sensor-bridge-e2e-latency-tool/introduction/getting-started), read Nov 24, 2026). Both measure a single path. A clock that counts continuously and is read from every frame measures all of them in one recording.
@@ -2350,7 +2350,7 @@ A product that has not yet received the FCC authorization it needs is sold on th
 - Your order is conditional on that authorization. We do not ship the product before it is obtained.
 - If authorization is not obtained, your order is cancelled and you receive a full refund.
 
-The same three conditions are shown at checkout.
+The same three conditions are shown before you pay.
 
 **02** Pre-orders
 
@@ -2361,7 +2361,7 @@ A pre-order is an order for a product that is not yet in stock. The product page
 - You can cancel before it ships and we refund you in full, on request.
 - If an order holds a pre-order item and an in-stock item, the whole order ships together when the last item is ready.
 - If the product does not receive the FCC authorization it needs, we cancel the order and refund you in full.
-- Prices are in US dollars. Sales tax and shipping are shown at checkout before you pay.
+- Prices are in US dollars. Sales tax and shipping are shown before you pay.
 
 ## If we are late
 
